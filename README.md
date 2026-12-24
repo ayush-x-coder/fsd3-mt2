@@ -7,6 +7,13 @@ A full-stack web application for managing campus events and student registration
 - **Roll No.:** 2500320100367
 - **Repository:** https://github.com/ayush-x-coder/fsd3-mt2.git
 
+## Live Demo (Deployed on Render)
+- **Frontend App:** https://fsd3-mt2-frontend-upht.onrender.com
+- **Backend API:** https://fsd3-mt2-backend-gwcw.onrender.com
+- **API Health Check:** https://fsd3-mt2-backend-gwcw.onrender.com/api/health
+
+> *Note: The backend runs on Render's Free tier and may take ~30–60 seconds to wake up on the first request after inactivity.*
+
 ---
 
 ## Project Structure
